@@ -1,4 +1,4 @@
-Type `search (keywords) [-system | -star | -planet]*` to search for a star system, star, or exoplanet. Searches are not case-sensitive.
+Type `search (keywords) [-system | -star | -planet]` to search for a star system, star, or exoplanet. Searches are not case-sensitive.
 
 Enter the number preceding an option to view that option. Enter `0` at any point to go back to the home view.
 
