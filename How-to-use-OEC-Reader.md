@@ -1,3 +1,13 @@
+## v0.3.0 and After
+
+Search by typing into the search box.
+
+Filter the search by checking / unchecking the boxes next to "system", "star", and "planet".
+
+Click the sync icon at the top left to update the database. (This is equivalent to `update,parse,serialize`).
+
+## v0.2.0 and Before
+
 Type `search (keywords) [-system | -star | -planet]` to search for a star system, star, or exoplanet. Searches are not case-sensitive.
 
 Enter the number preceding an option to view that option. Enter `home` at any point to go back to the home view.
